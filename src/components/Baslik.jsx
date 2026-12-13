@@ -8,9 +8,9 @@ export default function Baslik({ onYeniClick }) {
           AI
         </div>
         <div>
-          <h1 className="text-2xl font-bold text-slate-900">İstem Kütüphanesi</h1>
+          <h1 className="text-2xl font-bold text-slate-900">Prompt Kütüphanesi</h1>
           <p className="text-sm text-slate-500">
-            İşe yarayan yapay zeka istemlerini kaydet, bul ve tek tıkla kopyala.
+            İşe yarayan yapay zeka prompt'larını kaydet, bul ve tek tıkla kopyala.
           </p>
         </div>
       </div>
@@ -18,7 +18,7 @@ export default function Baslik({ onYeniClick }) {
         onClick={onYeniClick}
         className="rounded-lg bg-indigo-600 px-4 py-2.5 font-medium text-white shadow transition hover:bg-indigo-700"
       >
-        + Yeni İstem
+        + Yeni Prompt
       </button>
     </header>
   )

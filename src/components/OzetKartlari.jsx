@@ -7,7 +7,7 @@ export default function OzetKartlari({ istemler }) {
 
   // Kartları bir dizi olarak tanımlayıp map ile çiziyoruz (kod tekrarını önler)
   const kartlar = [
-    { baslik: 'Toplam İstem', deger: istemler.length, ikon: '📚', renk: 'bg-indigo-50 text-indigo-700' },
+    { baslik: 'Toplam Prompt', deger: istemler.length, ikon: '📚', renk: 'bg-indigo-50 text-indigo-700' },
     { baslik: 'Favoriler', deger: favoriSayisi, ikon: '⭐', renk: 'bg-amber-50 text-amber-700' },
     { baslik: 'En Çok Kullanılan Kategori', deger: enCokKategori(istemler), ikon: '🏷️', renk: 'bg-emerald-50 text-emerald-700' },
   ]

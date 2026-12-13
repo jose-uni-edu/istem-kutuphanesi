@@ -23,7 +23,7 @@ export default function IstemFormu({ duzenlenecek, onKaydet, onKapat }) {
     e.preventDefault() // Sayfanın yenilenmesini engeller
     // Basit doğrulama: başlık ve içerik boş olamaz
     if (!form.baslik.trim() || !form.icerik.trim()) {
-      setHata('Başlık ve istem metni boş bırakılamaz.')
+      setHata('Başlık ve prompt metni boş bırakılamaz.')
       return
     }
     onKaydet({
@@ -47,7 +47,7 @@ export default function IstemFormu({ duzenlenecek, onKaydet, onKapat }) {
         className="max-h-full w-full max-w-lg space-y-4 overflow-y-auto rounded-2xl bg-white p-6 shadow-xl"
       >
         <h2 className="text-xl font-bold text-slate-900">
-          {duzenlenecek ? 'İstemi Düzenle' : 'Yeni İstem Ekle'}
+          {duzenlenecek ? "Prompt'u Düzenle" : 'Yeni Prompt Ekle'}
         </h2>
 
         <label className="block space-y-1">
@@ -56,7 +56,7 @@ export default function IstemFormu({ duzenlenecek, onKaydet, onKapat }) {
         </label>
 
         <label className="block space-y-1">
-          <span className="text-sm font-medium">İstem metni</span>
+          <span className="text-sm font-medium">Prompt metni</span>
           <textarea name="icerik" value={form.icerik} onChange={degistir} rows={6} className={alanStili} placeholder="Yapay zekaya vereceğin talimatı buraya yaz..." />
         </label>
 

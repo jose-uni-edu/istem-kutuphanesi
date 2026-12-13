@@ -7,8 +7,8 @@ export default function IstemListesi({ istemler, ...islemler }) {
     return (
       <div className="rounded-xl border-2 border-dashed border-slate-300 bg-white p-10 text-center text-slate-500">
         <p className="text-4xl">🗂️</p>
-        <p className="mt-2 font-medium">Gösterilecek istem bulunamadı.</p>
-        <p className="text-sm">Filtreleri değiştirmeyi ya da yeni bir istem eklemeyi dene.</p>
+        <p className="mt-2 font-medium">Gösterilecek prompt bulunamadı.</p>
+        <p className="text-sm">Filtreleri değiştirmeyi ya da yeni bir prompt eklemeyi dene.</p>
       </div>
     )
   }

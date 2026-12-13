@@ -35,7 +35,7 @@ export default function App() {
   }
 
   const sil = (id) => {
-    if (confirm('Bu istemi silmek istediğine emin misin?')) {
+    if (confirm("Bu prompt'u silmek istediğine emin misin?")) {
       setIstemler(istemler.filter((i) => i.id !== id))
     }
   }
@@ -80,7 +80,7 @@ export default function App() {
       <FiltreCubugu filtre={filtre} setFiltre={setFiltre} />
 
       <p className="text-sm text-slate-500">
-        {gorunenler.length} / {istemler.length} istem gösteriliyor
+        {gorunenler.length} / {istemler.length} prompt gösteriliyor
       </p>
 
       <IstemListesi
