@@ -86,10 +86,10 @@ Bu projenin geliştirilmesinde yapay zeka asistanı (Claude) aşağıdaki aşama
 
 | Aşama | Yapay zeka nasıl kullanıldı |
 | --- | --- |
-| **Planlama** | Proje fikri (prompt kütüphanesi) seçildi; özellik listesi, veri yapısı (bir prompt'un hangi alanlardan oluşacağı) ve klasör yapısı yapay zekayla birlikte planlandı. |
+
 | **Bileşen üretimi** | React bileşenleri (`IstemKarti`, `IstemFormu`, `FiltreCubugu` vb.), `useLocalStorage` hook'u ve Tailwind sınıfları yapay zekaya prompt yazılarak üretildi; kodlara açıklayıcı Türkçe yorumlar eklettirildi. |
 | **Hata ayıklama** | Panoya kopyalama bazı tarayıcılarda izin hatası verebildiği için yedek bir kopyalama yöntemi eklendi. Ekleme, arama, filtreleme, silme, düzenleme ve sayfa yenilendikten sonra verinin korunması otomatik tarayıcı testiyle kontrol edildi. |
-| **Dokümantasyon** | Bu README dosyası, kurulum adımları ve "uygulama nasıl çalışır" açıklaması yapay zeka yardımıyla yazıldı. |
+
 
 **Öğrendiklerim:** Yapay zekaya ne istediğimi net, adım adım ve örneklerle anlattığımda daha iyi sonuç aldım. Üretilen kodu satır satır okuyup anlamak ve tarayıcıda denemek, hataları erken fark etmemi sağladı.
 
