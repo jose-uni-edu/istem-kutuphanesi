@@ -1,4 +1,4 @@
-# 📚 Prompt Kütüphanesi
+#  Prompt Kütüphanesi
 
 Yapay zeka araçlarıyla çalışırken işe yarayan prompt'ları (istemleri) kaybetmemek için hazırlanmış bir web uygulaması. Kullanıcı prompt'larını başlık, kategori, etiket ve hangi AI aracı için yazıldığı bilgisiyle kaydeder; daha sonra arar, filtreler, favorilere ekler ve tek tıkla kopyalar.
 
@@ -6,7 +6,7 @@ Yapay zeka araçlarıyla çalışırken işe yarayan prompt'ları (istemleri) ka
 
 ![Uygulamanın ekran görüntüsü](docs/ekran-goruntusu.png)
 
-## ✨ Özellikler
+##  Özellikler
 
 - **Prompt ekleme, düzenleme ve silme** (CRUD) — açılır pencere (modal) form ile
 - **Arama:** başlık, prompt metni ve etiketler içinde anlık arama
@@ -20,7 +20,7 @@ Yapay zeka araçlarıyla çalışırken işe yarayan prompt'ları (istemleri) ka
 
 ![Yeni prompt ekleme formu](docs/ekran-goruntusu-form.png)
 
-## 🛠️ Kullanılan Teknolojiler
+## Kullanılan Teknolojiler
 
 | Teknoloji | Ne için kullanıldı |
 | --- | --- |
@@ -30,7 +30,7 @@ Yapay zeka araçlarıyla çalışırken işe yarayan prompt'ları (istemleri) ka
 | LocalStorage | Verilerin tarayıcıda saklanması |
 | [Netlify](https://netlify.com) | Canlıya alma (yayınlama) |
 
-## 🚀 Kurulum
+## Kurulum
 
 Bilgisayarınızda [Node.js](https://nodejs.org) (20.19 veya üzeri) kurulu olmalıdır.
 
@@ -50,7 +50,7 @@ Tarayıcıda `http://localhost:5173` adresini açın.
 
 Yayın için derleme almak isterseniz: `npm run build` (çıktı `dist/` klasörüne yazılır).
 
-## 📁 Klasör Yapısı
+##  Klasör Yapısı
 
 ```
 src/
@@ -73,14 +73,14 @@ src/
 └── index.css              # Tailwind CSS
 ```
 
-## ⚙️ Uygulama Nasıl Çalışır?
+##  Uygulama Nasıl Çalışır?
 
 1. **Veri nerede?** Tüm prompt'lar `App.jsx` içinde tek bir dizi (state) olarak tutulur. Bu dizi `useLocalStorage` hook'u ile oluşturulduğu için her değişiklik otomatik olarak LocalStorage'a yazılır. LocalStorage boşsa `ornekIstemler.js` içindeki örnekler yüklenir.
 2. **Veri akışı:** `App` veriyi ve işlem fonksiyonlarını (`kaydet`, `sil`, `favoriDegistir`, `kopyala`) **props** ile alt bileşenlere gönderir. Bileşenler veriyi kendileri değiştirmez, sadece bu fonksiyonları çağırır.
 3. **Filtreleme:** Arama metni ve seçili filtreler ayrı bir state'te tutulur. Her çizimde prompt'lar `filter()` ile süzülür ve sadece eşleşenler listelenir.
 4. **Kopyalama:** `navigator.clipboard.writeText()` ile metin panoya kopyalanır ve prompt'un `kopyalanma` sayısı 1 artırılır.
 
-## 🤖 Yapay Zekanın Kullanımı
+##  Yapay Zekanın Kullanımı
 
 Bu projenin geliştirilmesinde yapay zeka asistanı (Claude) aşağıdaki aşamalarda kullanıldı:
 
@@ -93,6 +93,6 @@ Bu projenin geliştirilmesinde yapay zeka asistanı (Claude) aşağıdaki aşama
 
 **Öğrendiklerim:** Yapay zekaya ne istediğimi net, adım adım ve örneklerle anlattığımda daha iyi sonuç aldım. Üretilen kodu satır satır okuyup anlamak ve tarayıcıda denemek, hataları erken fark etmemi sağladı.
 
-## 📄 Lisans
+## Lisans
 
 Bu proje eğitim amacıyla hazırlanmıştır.
