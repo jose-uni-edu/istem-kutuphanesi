@@ -2,25 +2,25 @@
 
 Yapay zeka araçlarıyla çalışırken işe yarayan istemleri (prompt) kaybetmemek için hazırlanmış bir web uygulaması. Kullanıcı istemlerini başlık, kategori, etiket ve hangi AI aracı için yazıldığı bilgisiyle kaydeder; daha sonra arar, filtreler, favorilere ekler ve tek tıkla kopyalar.
 
-🔗 **Canlı demo:** https://SITE-ADINIZ.netlify.app _(yayına aldıktan sonra kendi linkinizle değiştirin)_
+🔗  **Canlı demo:** [istem-kutuphanesi.netlify.app](https://istem-kutuphanesi.netlify.app)
 
-![Uygulamanın ekran görüntüsü](docs/ekran-goruntusu.png)
+![Uygulamanın ekran görüntüsü](docs/ekran-goruntusu.png) 
 
 ## ✨ Özellikler
 
-- **İstem ekleme, düzenleme ve silme** (CRUD) — açılır pencere (modal) form ile
-- **Arama:** başlık, istem metni ve etiketler içinde anlık arama
-- **Filtreleme:** kategoriye, AI aracına (ChatGPT, Claude, Gemini, Copilot, Midjourney) ve favorilere göre
-- **Favoriler:** yıldıza tıklayarak istemi favorilere ekleme
-- **Tek tıkla kopyalama:** istem metni panoya kopyalanır, kopyalanma sayısı tutulur
-- **Özet kartları:** toplam istem, favori sayısı, en çok kullanılan kategori
-- **Örnek veriler:** ilk açılışta 6 örnek istem gelir
-- **Kalıcı veri:** tüm veriler tarayıcının **LocalStorage**'ında saklanır, sayfa yenilense de kaybolmaz
-- **Duyarlı (responsive) tasarım:** telefon, tablet ve bilgisayarda düzgün görünür
+- İstem ekleme, düzenleme ve silme (CRUD) — açılır pencere (modal) form ile
+- Arama: başlık, istem metni ve etiketler içinde anlık arama
+- Filtreleme: kategoriye, AI aracına (ChatGPT, Claude, Gemini, Copilot, Midjourney) ve favorilere göre
+- Favoriler: yıldıza tıklayarak istemi favorilere ekleme
+- Tek tıkla kopyalama: istem metni panoya kopyalanır, kopyalanma sayısı tutulur
+- Özet kartları: toplam istem, favori sayısı, en çok kullanılan kategori
+- Örnek veriler: ilk açılışta 6 örnek istem gelir
+- Kalıcı veri: tüm veriler tarayıcının LocalStorage'ında saklanır, sayfa yenilense de kaybolmaz
+- Duyarlı (responsive) tasarım: telefon, tablet ve bilgisayarda düzgün görünür
 
 ![Yeni istem ekleme formu](docs/ekran-goruntusu-form.png)
 
-## 🛠️ Kullanılan Teknolojiler
+Kullanılan Teknolojiler
 
 | Teknoloji | Ne için kullanıldı |
 | --- | --- |
@@ -30,13 +30,13 @@ Yapay zeka araçlarıyla çalışırken işe yarayan istemleri (prompt) kaybetme
 | LocalStorage | Verilerin tarayıcıda saklanması |
 | [Netlify](https://netlify.com) | Canlıya alma (yayınlama) |
 
-## 🚀 Kurulum
+Kurulum
 
 Bilgisayarınızda [Node.js](https://nodejs.org) (20.19 veya üzeri) kurulu olmalıdır.
 
 ```bash
 # 1. Depoyu bilgisayarınıza indirin
-git clone https://github.com/KULLANICI-ADINIZ/istem-kutuphanesi.git
+git clone https://github.com/jose-uni-edu/istem-kutuphanesi.git
 cd istem-kutuphanesi
 
 # 2. Gerekli paketleri yükleyin
@@ -50,7 +50,7 @@ Tarayıcıda `http://localhost:5173` adresini açın.
 
 Yayın için derleme almak isterseniz: `npm run build` (çıktı `dist/` klasörüne yazılır).
 
-## 📁 Klasör Yapısı
+Klasör Yapısı
 
 ```
 src/
@@ -75,23 +75,23 @@ src/
 
 ## ⚙️ Uygulama Nasıl Çalışır?
 
-1. **Veri nerede?** Tüm istemler `App.jsx` içinde tek bir dizi (state) olarak tutulur. Bu dizi `useLocalStorage` hook'u ile oluşturulduğu için her değişiklik otomatik olarak LocalStorage'a yazılır. LocalStorage boşsa `ornekIstemler.js` içindeki örnekler yüklenir.
-2. **Veri akışı:** `App` veriyi ve işlem fonksiyonlarını (`kaydet`, `sil`, `favoriDegistir`, `kopyala`) **props** ile alt bileşenlere gönderir. Bileşenler veriyi kendileri değiştirmez, sadece bu fonksiyonları çağırır.
-3. **Filtreleme:** Arama metni ve seçili filtreler ayrı bir state'te tutulur. Her çizimde istemler `filter()` ile süzülür ve sadece eşleşenler listelenir.
-4. **Kopyalama:** `navigator.clipboard.writeText()` ile metin panoya kopyalanır ve istemin `kopyalanma` sayısı 1 artırılır.
+1. Veri nerede? Tüm istemler `App.jsx` içinde tek bir dizi (state) olarak tutulur. Bu dizi `useLocalStorage` hook'u ile oluşturulduğu için her değişiklik otomatik olarak LocalStorage'a yazılır. LocalStorage boşsa `ornekIstemler.js` içindeki örnekler yüklenir.
+2. Veri akışı: `App` veriyi ve işlem fonksiyonlarını (`kaydet`, `sil`, `favoriDegistir`, `kopyala`) props ile alt bileşenlere gönderir. Bileşenler veriyi kendileri değiştirmez, sadece bu fonksiyonları çağırır.
+3. Filtreleme: Arama metni ve seçili filtreler ayrı bir state'te tutulur. Her çizimde istemler `filter()` ile süzülür ve sadece eşleşenler listelenir.
+4. Kopyalama: `navigator.clipboard.writeText()` ile metin panoya kopyalanır ve istemin `kopyalanma` sayısı 1 artırılır.
 
-## 🤖 Yapay Zekanın Kullanımı
+Yapay Zekanın Kullanımı
 
 Bu projenin geliştirilmesinde yapay zeka asistanı (Claude) aşağıdaki aşamalarda kullanıldı:
 
-| Aşama | Yapay zeka nasıl kullanıldı |
-| --- | --- |
-| **Planlama** | Proje fikri (istem kütüphanesi) seçildi; özellik listesi, veri yapısı (bir istemin hangi alanlardan oluşacağı) ve klasör yapısı yapay zekayla birlikte planlandı. |
-| **Bileşen üretimi** | React bileşenleri (`IstemKarti`, `IstemFormu`, `FiltreCubugu` vb.), `useLocalStorage` hook'u ve Tailwind sınıfları yapay zekaya istem yazılarak üretildi; kodlara açıklayıcı Türkçe yorumlar eklettirildi. |
-| **Hata ayıklama** | Panoya kopyalama bazı tarayıcılarda izin hatası verebildiği için yedek bir kopyalama yöntemi eklendi. Ekleme, arama, filtreleme, silme, düzenleme ve sayfa yenilendikten sonra verinin korunması otomatik tarayıcı testiyle kontrol edildi. |
-| **Dokümantasyon** | Bu README dosyası, kurulum adımları ve "uygulama nasıl çalışır" açıklaması yapay zeka yardımıyla yazıldı. |
+Yapay zeka nasıl kullanıldı?
 
-**Öğrendiklerim:** Yapay zekaya ne istediğimi net, adım adım ve örneklerle anlattığımda daha iyi sonuç aldım. Üretilen kodu satır satır okuyup anlamak ve tarayıcıda denemek, hataları erken fark etmemi sağladı.
+Bileşen üretimi: React bileşenleri (`IstemKarti`, `IstemFormu`, `FiltreCubugu` vb.), `useLocalStorage` hook'u ve Tailwind sınıfları yapay zekaya istem yazılarak üretildi; kodlara açıklayıcı Türkçe yorumlar eklettirildi. |
+
+Hata ayıklama: Panoya kopyalama bazı tarayıcılarda izin hatası verebildiği için yedek bir kopyalama yöntemi eklendi. Ekleme, arama, filtreleme, silme, düzenleme ve sayfa yenilendikten sonra verinin korunması otomatik tarayıcı testiyle kontrol edildi. |
+
+
+Öğrendiklerim: Yapay zekaya ne istediğimi net, adım adım ve örneklerle anlattığımda daha iyi sonuç aldım. Üretilen kodu satır satır okuyup anlamak ve tarayıcıda denemek, hataları erken fark etmemi sağladı.
 
 ## 📄 Lisans
 
