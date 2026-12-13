@@ -1,6 +1,0 @@
-/* Tailwind CSS v4: tek satırla tüm Tailwind sınıflarını projeye dahil eder */
-@import "tailwindcss";
-
-body {
-  @apply bg-slate-50 text-slate-800 antialiased;
-}
